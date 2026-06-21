@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpanishFlip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo">🇪🇸 SpanishFlip</div>
+    <button id="resetBtn" class="reset-btn" title="Reset all progress">Reset Progress</button>
+  </header>
+
+  <!-- ===== MAIN APP ===== -->
+  <main>
+
+    <!-- Progress bar -->
+    <div class="progress-wrap">
+      <div class="progress-info">
+        <span id="progressLabel">Card 1 of 30</span>
+        <span id="scoreLabel">✅ 0 &nbsp; 🔄 0</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Flashcard scene -->
+    <div class="scene" id="scene">
+      <div class="card" id="card">
+
+        <!-- Front: Spanish word -->
+        <div class="card-face card-front">
+          <p class="card-hint">Spanish</p>
+          <h1 class="card-word" id="spanishWord"></h1>
+          <button class="audio-btn" id="audioBtn" title="Hear pronunciation">🔊</button>
+          <p class="card-tap">Tap card to reveal</p>
+        </div>
+
+        <!-- Back: English meaning -->
+        <div class="card-face card-back">
+          <p class="card-hint">English</p>
+          <h1 class="card-word" id="englishWord"></h1>
+          <p class="card-tap">How did you do?</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Answer buttons (shown after flip) -->
+    <div class="answer-btns" id="answerBtns">
+      <button class="btn btn-learning" id="learningBtn">🔄 Still Learning</button>
+      <button class="btn btn-gotit" id="gotItBtn">✅ Got It!</button>
+    </div>
+
+    <!-- Hint button and emoji display (shown before flip) -->
+    <div class="hint-area" id="hintArea">
+      <button class="hint-btn" id="hintBtn">💡 Show Hint</button>
+      <div class="hint-emoji" id="hintEmoji"></div>
+    </div>
+
+    <!-- Flip hint (shown before flip) -->
+    <p class="flip-hint" id="flipHint">Click the card to flip it</p>
+
+  </main>
+
+  <!-- ===== SUMMARY SCREEN ===== -->
+  <div class="summary-overlay" id="summaryOverlay">
+    <div class="summary-box">
+      <div class="summary-emoji" id="summaryEmoji"></div>
+      <h2 class="summary-title">Round Complete!</h2>
+      <p class="summary-score" id="summaryScore"></p>
+      <p class="summary-sub" id="summarySub"></p>
+      <div class="summary-btns">
+        <button class="btn btn-gotit" id="reviewLearningBtn">🔄 Review Still Learning</button>
+        <button class="btn btn-outline" id="restartAllBtn">↺ Restart All Cards</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
